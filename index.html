@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cina Cookies</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-area">
+      <img src="img/cinalogo.png" alt="Logo Cina Cookies">
+    </div>
+
+    <nav class="menu">
+      <a href="#inicio">Início</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#produtos">Cardápio</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#presentes">Presentes</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button class="cart-button" id="abrirCarrinho">
+      Carrinho <span id="contadorCarrinho">0</span>
+    </button>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <span class="tag">🍪 Cookies artesanais em Itapetininga</span>
+
+        <h1>
+          Cookies recheados,
+          <span>feitos com carinho</span>
+        </h1>
+
+        <p>
+          Na Cina Cookies, cada receita é preparada artesanalmente para entregar
+          aquele cookie macio por dentro, crocante por fora e cheio de sabor.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#produtos" class="btn-primary">Ver cardápio</a>
+          <a href="#como-funciona" class="btn-secondary">Como pedir</a>
+        </div>
+
+        <div class="hero-highlights">
+          <div>
+            <strong>100%</strong>
+            <span>Artesanal</span>
+          </div>
+
+          <div>
+            <strong>23+</strong>
+            <span>Opções no cardápio</span>
+          </div>
+
+          <div>
+            <strong>📍</strong>
+            <span>Itapetininga</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-photo-card">
+          <img src="img/ferreiro.png" alt="Cookie recheado da Cina Cookies">
+
+          <div class="hero-floating-card top-card">
+            <strong>Recheados</strong>
+            <span>Sabores especiais</span>
+          </div>
+
+          <div class="hero-floating-card bottom-card">
+            <strong>Pedido fácil</strong>
+            <span>Pelo WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="como-funciona-section" id="como-funciona">
+      <div class="section-title">
+        <span>Como funciona</span>
+
+        <h2>Seu pedido em poucos passos</h2>
+
+        <p>
+          Escolha seus sabores, finalize pelo WhatsApp e aguarde a confirmação da Cina.
+        </p>
+      </div>
+
+      <div class="passos-container">
+        <div class="passo-card">
+          <strong>1</strong>
+          <h3>Escolha seus sabores</h3>
+          <p>Veja o cardápio e adicione os cookies, caixinhas ou tortinhas ao carrinho.</p>
+        </div>
+
+        <div class="passo-card">
+          <strong>2</strong>
+          <h3>Monte seu pedido</h3>
+          <p>Informe retirada ou entrega, forma de pagamento e observações importantes.</p>
+        </div>
+
+        <div class="passo-card">
+          <strong>3</strong>
+          <h3>Envie pelo WhatsApp</h3>
+          <p>O pedido será enviado automaticamente para a Cina Cookies.</p>
+        </div>
+
+        <div class="passo-card">
+          <strong>4</strong>
+          <h3>Aguarde confirmação</h3>
+          <p>A disponibilidade, pagamento, retirada ou entrega serão combinados por lá.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="produtos-section" id="produtos">
+      <div class="section-title">
+        <span>Cardápio</span>
+
+        <h2>Escolha seus cookies favoritos 🍪</h2>
+
+        <p>
+          Selecione os sabores, adicione ao carrinho e finalize seu pedido pelo WhatsApp.
+        </p>
+      </div>
+
+      <div class="filtros-produtos">
+        <button class="filtro-btn ativo" data-categoria="Todos">Todos</button>
+        <button class="filtro-btn" data-categoria="Cookies especiais">Cookies especiais</button>
+        <button class="filtro-btn" data-categoria="Linha Mini Box">Mini Box</button>
+        <button class="filtro-btn" data-categoria="Tortinhas de brigadeiro">Tortinhas</button>
+        <button class="filtro-btn" data-categoria="Combos e caixas">Combos e caixas</button>
+      </div>
+
+      <div class="produtos-categorias" id="listaProdutos"></div>
+    </section>
+
+    <section class="clientes-section" id="clientes">
+      <div class="clientes-container">
+        <div class="clientes-title">
+          <span>Clientes</span>
+
+          <h2>Quem já provou, aprovou 🍪</h2>
+
+          <p>
+            Alguns registros de clientes que já experimentaram os cookies da Cina.
+          </p>
+        </div>
+
+        <div class="clientes-galeria">
+          <div class="cliente-card">
+            <img src="img/cliente1.png" alt="Cliente com cookies da Cina Cookies">
+          </div>
+
+          <div class="cliente-card">
+            <img src="img/cliente2.png" alt="Cliente com cookies da Cina Cookies">
+          </div>
+
+          <div class="cliente-card">
+            <img src="img/cliente3.png" alt="Cliente com cookies da Cina Cookies">
+          </div>
+
+          <div class="cliente-card">
+            <img src="img/cliente4.png" alt="Cliente com cookies da Cina Cookies">
+          </div>
+
+          <div class="cliente-card">
+            <img src="img/cliente5.png" alt="Cliente com cookies da Cina Cookies">
+          </div>
+
+          <div class="cliente-card">
+            <img src="img/cliente6.png" alt="Cliente com cookies da Cina Cookies">
+          </div>
+
+          <div class="cliente-card">
+            <img src="img/cliente7.png" alt="Cliente com cookies da Cina Cookies">
+          </div>
+        </div>
+
+        <div class="clientes-action">
+          <a href="#produtos" class="btn-primary">Quero experimentar também</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="presentes-section" id="presentes">
+      <div class="presentes-container">
+
+        <div class="presentes-text">
+          <span class="presentes-badge">Presentes e encomendas</span>
+
+          <h2>Caixinhas especiais para presentear 🎁</h2>
+
+          <p>
+            Surpreenda alguém especial com cookies artesanais feitos com carinho.
+            As caixinhas da Cina Cookies são perfeitas para aniversários, datas especiais,
+            pedidos românticos, lembrancinhas ou para adoçar o dia de alguém.
+          </p>
+
+          <p>
+            Para encomendas maiores ou presentes personalizados, recomendamos que o pedido
+            seja feito com até <strong>2 semanas de antecedência</strong>, garantindo mais cuidado
+            na preparação, organização dos sabores e disponibilidade na agenda.
+          </p>
+
+          <a href="#produtos" class="btn-primary">Montar meu presente</a>
+        </div>
+
+        <div class="presentes-cards">
+          <div class="presente-card">
+            <div class="presente-icon">🎁</div>
+
+            <h3>Caixinhas personalizadas</h3>
+
+            <p>
+              Escolha os sabores e monte uma opção especial para presentear.
+            </p>
+          </div>
+
+          <div class="presente-card">
+            <div class="presente-icon">📅</div>
+
+            <h3>Encomendas antecipadas</h3>
+
+            <p>
+              Para pedidos maiores ou personalizados, recomendamos até 2 semanas de antecedência.
+            </p>
+          </div>
+
+          <div class="presente-card">
+            <div class="presente-icon">💌</div>
+
+            <h3>Datas especiais</h3>
+
+            <p>
+              Ideal para aniversários, Dia dos Namorados, surpresas, lembrancinhas e momentos especiais.
+            </p>
+          </div>
+
+          <div class="presente-card">
+            <div class="presente-icon">💬</div>
+
+            <h3>Tudo pelo WhatsApp</h3>
+
+            <p>
+              Pedido, confirmação, pagamento, retirada ou entrega são combinados diretamente por lá.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="sobre-section" id="sobre">
+      <div class="sobre-container">
+
+        <div class="sobre-content">
+          <span class="sobre-badge">Sobre a Cina Cookies</span>
+
+          <h2>
+            Cookies artesanais feitos com afeto, sabor e cuidado em cada detalhe.
+          </h2>
+
+          <p>
+            Me chamo Cibele, e foi do meu afeto pela confeitaria e de muitas
+            fornadas que nasceu a Cina Cookies.
+          </p>
+
+          <p>
+            Sempre acreditei que um bom cookie vai além do sabor: ele traz
+            aconchego, memória afetiva e aquele momento gostoso no meio da
+            correria do dia.
+          </p>
+
+          <p>
+            Aqui, cada receita é feita artesanalmente, com ingredientes
+            selecionados e atenção a cada detalhe. Meu objetivo é entregar
+            cookies macios por dentro, crocantes por fora e feitos com todo
+            o carinho que você merece.
+          </p>
+
+          <div class="sobre-actions">
+            <a href="#produtos" class="btn-primary">Ver cardápio</a>
+
+            <span>📍 Itapetininga</span>
+          </div>
+        </div>
+
+        <div class="sobre-visual">
+          <div class="sobre-logo-card">
+            <img src="img/cinalogo.png" alt="Logo Cina Cookies">
+
+            <h3>Cina Cookies</h3>
+
+            <p>
+              Sabores especiais, receitas artesanais e cookies preparados com
+              carinho para tornar o seu dia mais doce.
+            </p>
+          </div>
+
+          <div class="sobre-info-grid">
+            <div class="sobre-info">
+              <strong>100%</strong>
+              <span>Artesanal</span>
+            </div>
+
+            <div class="sobre-info">
+              <strong>🍪</strong>
+              <span>Recheados</span>
+            </div>
+
+            <div class="sobre-info">
+              <strong>✨</strong>
+              <span>Feitos com carinho</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="carrinho" id="carrinho">
+    <div class="carrinho-header">
+      <h2>Seu carrinho</h2>
+
+      <button id="fecharCarrinho">×</button>
+    </div>
+
+    <div class="carrinho-itens" id="itensCarrinho">
+      <p class="carrinho-vazio">Seu carrinho está vazio.</p>
+    </div>
+
+    <div class="pedido-form">
+      <h3>Dados do pedido</h3>
+
+      <label for="nomeCliente">Seu nome</label>
+      <input
+        type="text"
+        id="nomeCliente"
+        placeholder="Digite seu nome"
+      >
+
+      <label for="formaRecebimento">Forma de recebimento</label>
+      <select id="formaRecebimento">
+        <option value="Retirada">Retirada</option>
+        <option value="Entrega">Entrega</option>
+      </select>
+
+      <p class="aviso-entrega">
+        Entrega disponível mediante consulta. Retirada combinada pelo WhatsApp.
+      </p>
+
+      <label for="enderecoCliente">Endereço, se for entrega</label>
+      <input
+        type="text"
+        id="enderecoCliente"
+        placeholder="Rua, número, bairro"
+      >
+
+      <label for="formaPagamento">Forma de pagamento</label>
+      <select id="formaPagamento">
+        <option value="Pix">Pix</option>
+        <option value="Cartão de crédito">Cartão de crédito</option>
+        <option value="Cartão de débito">Cartão de débito</option>
+        <option value="Dinheiro">Dinheiro</option>
+        <option value="Mercado Pago">Mercado Pago</option>
+      </select>
+
+      <p class="mensagem-pagamento" id="mensagemPagamento">
+        Chave Pix será enviada na confirmação do pedido.
+      </p>
+
+      <div class="campo-troco" id="campoTroco">
+        <label for="trocoCliente">Troco para quanto?</label>
+
+        <input
+          type="text"
+          id="trocoCliente"
+          placeholder="Ex: R$ 50,00"
+        >
+      </div>
+
+      <label for="pedidoPresente">É para presente?</label>
+      <select id="pedidoPresente">
+        <option value="Não">Não</option>
+        <option value="Sim">Sim</option>
+      </select>
+
+      <div class="campo-presente" id="campoPresente">
+        <p class="aviso-presente">
+          Presentes personalizados dependem de confirmação pelo WhatsApp.
+        </p>
+
+        <label for="nomePresente">Nome de quem vai receber</label>
+        <input
+          type="text"
+          id="nomePresente"
+          placeholder="Ex: Ana"
+        >
+
+        <label for="mensagemPresente">Mensagem curta para acompanhar</label>
+        <textarea
+          id="mensagemPresente"
+          rows="3"
+          placeholder="Ex: Feliz aniversário! Com carinho..."
+        ></textarea>
+
+        <label for="dataPresente">Data desejada</label>
+        <input
+          type="text"
+          id="dataPresente"
+          placeholder="Ex: 20/06"
+        >
+
+        <label for="observacaoPresente">Observação do presente</label>
+        <textarea
+          id="observacaoPresente"
+          rows="3"
+          placeholder="Ex: Quero uma caixinha bonita com sabores mais doces."
+        ></textarea>
+      </div>
+
+      <label for="observacaoGeralPedido">Observação geral do pedido</label>
+      <textarea
+        id="observacaoGeralPedido"
+        rows="3"
+        placeholder="Ex: prefiro sabores mais doces, retirar às 18h, caprichar na embalagem..."
+      ></textarea>
+
+      <div class="campo-observacao-caixa" id="campoObservacaoCaixa">
+        <label for="observacaoPedido">Sabores da caixa</label>
+
+        <textarea
+          id="observacaoPedido"
+          rows="4"
+          placeholder="Ex: Caixa com 3 cookies: Kinder, Red Velvet e M&M's."
+        ></textarea>
+      </div>
+    </div>
+
+    <div class="carrinho-footer">
+      <div class="total">
+        <span>Total:</span>
+        <strong id="totalCarrinho">R$ 0,00</strong>
+      </div>
+
+      <p class="pagamento-info-final">
+        Pedido sujeito à disponibilidade de sabores e agenda. A confirmação final, pagamento, retirada ou entrega serão combinados pelo WhatsApp.
+      </p>
+
+      <button class="btn-finalizar" id="finalizarPedido">
+        Finalizar pelo WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <a
+    href="https://wa.me/5515996058095?text=Olá!%20Gostaria%20de%20falar%20com%20a%20Cina%20Cookies."
+    class="whatsapp-flutuante"
+    target="_blank"
+  >
+    WhatsApp
+  </a>
+
+  <footer class="footer" id="contato">
+    <h3>Cina Cookies</h3>
+
+    <p>Cookies artesanais feitos com carinho.</p>
+
+    <p>📍 Itapetininga</p>
+
+    <p>© 2026 Cina Cookies. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
